@@ -1,0 +1,1 @@
+Welcome to the Rendant wiki. This currently blank wiki will one day document the REST API component of Raofu, the brigading detection system for Reddit.
